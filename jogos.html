@@ -6,6 +6,25 @@
   <title>Jogos Educativos - SciLab Virtual</title>
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    .card-grid {
+      display: grid !important;
+      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      gap: 1.8rem !important;
+    }
+
+    @media (max-width: 900px) {
+      .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .card-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -30,9 +49,9 @@
     </p>
   </section>
 
-  <!-- Grade de Jogos (8 Módulos Completos) -->
+  <!-- Grade de Jogos (3x3 - 9 Módulos Completos) -->
   <main class="container" style="max-width: 1200px; margin: 0 auto 4rem auto; padding: 0 1.5rem;">
-    <div class="card-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.8rem;">
+    <div class="card-grid">
       
       <!-- 1. Escape Room -->
       <div class="card card-purple">
